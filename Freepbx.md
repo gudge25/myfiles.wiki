@@ -1,5 +1,3 @@
-Welcome to the myfiles wiki!
-
 
 [from-internal-bitrix]
 exten => _.,1,NoOp(${CALLERID(num)})
